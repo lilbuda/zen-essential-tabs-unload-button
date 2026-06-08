@@ -1,4 +1,4 @@
-# Essential Tabs Unload Button
+# Essential Tab Unload
 
 Adds Zen's built-in unload button (`-`) to Essential tabs as a small badge.
 
